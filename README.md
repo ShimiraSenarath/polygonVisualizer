@@ -1,0 +1,1 @@
+Open index.html in a browser. Move the mouse to update the test point and see closest points for each polygon.
